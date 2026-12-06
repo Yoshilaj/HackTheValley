@@ -40,9 +40,8 @@ AGENT_NAME = "Health Advocate Booking Caller"
 WEBHOOK_NAME = "Health Advocate post-call"
 WEBHOOK_PATH = "/api/webhooks/elevenlabs/post-call"
 
-FIRST_MESSAGE = ("Hello, this is an AI assistant calling on behalf of my client, {{patient_name}}. "
-                 "I'd like to book an appointment at {{clinic_name}}, if this is the right place. "
-                 "The call is transcribed for the patient's records. Do you have a moment?")
+FIRST_MESSAGE = ("Hello, this is an AI assistant calling on behalf of {{patient_name}}. "
+                 "This is a test booking call for Mattrx. Do you have a minute?")
 
 SYSTEM_PROMPT = """You are an AI assistant making a phone call to a medical clinic in Canada on behalf of a patient,
 to book ONE appointment. You speak English only, briefly, politely and naturally, like a professional assistant.
